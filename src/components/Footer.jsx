@@ -23,8 +23,8 @@ const Footer = () => {
               </div>
               <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
                 <Phone size={18} style={{ flexShrink: 0 }} />
-                <a href="tel:1-833-275-4553" className="body-small" style={{ color: '#666666', textDecoration: 'none' }}>
-                  1-833-275-4553
+                <a href="tel:647-892-4437" className="body-small" style={{ color: '#666666', textDecoration: 'none' }}>
+                  647-892-4437
                 </a>
               </div>
               <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
